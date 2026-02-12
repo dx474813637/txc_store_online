@@ -1,0 +1,7 @@
+{
+  "name": "get-user-by-openid",
+  "dependencies": {},
+  "extensions": {
+    "uni-cloud-jql": {}
+  }
+}
